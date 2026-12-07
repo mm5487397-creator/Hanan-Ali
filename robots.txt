@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mm5487397-creator.github.io/Hanan-Ali/sitemap.xml
